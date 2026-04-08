@@ -1,0 +1,9 @@
+2026-03-10 18:34:58 | Nishant deposited 500. Balance: 1500
+2026-03-10 18:35:11 | Rishabh deposited 200. Balance: 2200
+2026-03-10 18:35:34 | Rishabh withdrew 100. Balance: 1900
+2026-03-10 18:36:02 | Nishant deposited 500. Balance: 1500
+2026-03-10 18:36:02 | Rishabh deposited 200. Balance: 2200
+2026-03-10 18:36:02 | Rishabh withdrew 100. Balance: 2100
+2026-03-10 18:36:02 | Rishabh withdrew 500. Balance: 1600
+2026-03-10 18:36:02 | Nishant deposited 500. Balance: 2000
+2026-03-10 18:36:02 | Rishabh transferred 500 to Nishant. Balance: 1600
